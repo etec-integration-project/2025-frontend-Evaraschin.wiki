@@ -1,1 +1,0 @@
-https://etec-integration-project.github.io/2025-frontend-Evaraschin/
